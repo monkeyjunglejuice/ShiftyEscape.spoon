@@ -11,20 +11,31 @@ With that in mind, we can teach the <kbd>shift</kbd> key to pull double duty:
 - If <kbd>shift</kbd> is pressed and released in isolation, we can interpret it as <kbd>escape</kbd>
 - If <kbd>shift</kbd> is held down and used in combination with another key, then we can let it provide the normal <kbd>shift</kbd> key behavior
 
+## Installation
+
+1. Install [Hammerspoon 1](https://www.hammerspoon.org/v1/) first (For plugins written in Lua).
+
+2. Create the Hammerspoon directory and clone this repo:
+```sh
+mkdir -p ~/.hammerspoon/Spoons
+
+git clone https://github.com/monkeyjunglejuice/ShiftyEscape.spoon.git ~/.hammerspoon/Spoons/ShiftyEscape.spoon --depth 1
+```
+
+3. Put this in your `~/.hammerspoon/init.el`:
+```lua
+hs.loadSpoon("ShiftyEscape")
+spoon.ShiftyEscape:start()
+```
+
+4. Reload your Hammerspoon config and never look for your <kbd>escape</kbd> again.
+
 ## Compatibility
 
 This plugin is tested with:
 
 - macOS Tahoe 26.7 and Hammerspoon 1.1.1
 - macOS Sequoia 15.2 and Hammerspoon 1.0.0
-
-## Installation
-
-```sh
-mkdir -p ~/.hammerspoon/Spoons
-
-git clone https://github.com/monkeyjunglejuice/ShiftyEscape.spoon.git ~/.hammerspoon/Spoons/ShiftyEscape.spoon --depth 1
-```
 
 ## Credits
 
