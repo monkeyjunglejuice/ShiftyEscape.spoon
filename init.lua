@@ -1,4 +1,4 @@
---- ShiftyEscape
+--- ShiftyEscape Spoon
 ---
 --- Make the `shift` key more useful: If the `shift` key is tapped, treat it
 --- as the `escape` key. If the `shift` key is held down and used in

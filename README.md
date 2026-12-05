@@ -1,6 +1,6 @@
-# ⌨ Supercharge your SHIFT key: Hold it for SHIFT, tap it for ESCAPE! (MacOS)
+# ⌨ Supercharge your SHIFT key: Hold it for SHIFT, tap it for ESCAPE! (macOS)
 
-This is a must-have if you're on a MacBook and use your <kbd>esc</kbd> key often (like VIM or Evil Emacs users do) – even more so if you remapped your <kbd>caps lock</kbd> key to <kbd>control</kbd>. 
+This is a must-have if you're on a MacBook and use your <kbd>esc</kbd> key often (like VIM or Evil Emacs users do).
 
 ### A more useful shift key
 
@@ -11,57 +11,27 @@ With that in mind, we can teach the <kbd>shift</kbd> key to pull double duty:
 - If <kbd>shift</kbd> is pressed and released in isolation, we can interpret it as <kbd>escape</kbd>
 - If <kbd>shift</kbd> is held down and used in combination with another key, then we can let it provide the normal <kbd>shift</kbd> key behavior
 
-### Goes great with Touch Bar
+## Compatibility
 
-If you've got one of those fancy Touch Bar Macs, you might find yourself longing for the good ol' days of a tactile <kbd>escape</kbd> key. Look no further. 😅
+This plugin is tested with:
 
-### Optional: Free the caps lock key
-
-What's more useful than a "more useful shift key?" A more useful *and more-easily reachable* control key, of course. By repurposing the anachronistic caps lock key, we can skip the acrobatics needed to reach the physical control key. We can use <kbd>caps lock</kbd> to give us <kbd>control</kbd>right on the home row.
-
-Say goodbye to [Emacs pinky](http://wiki.c2.com/?EmacsPinky). 👋
-
-## Dependencies
-
-This functionality is developed and tested with the following dependencies:
-
-- macOS Sequoia 15.2
-- macOS Sierra 10.12
-- [Hammerspoon 1.0.0][hammerspoon]
-- [Hammerspoon 0.9.54][hammerspoon]
+- macOS Tahoe 26.7 and Hammerspoon 1.1.1
+- macOS Sequoia 15.2 and Hammerspoon 1.0.0
 
 ## Installation
-
-#### Just the basics
 
 ```sh
 mkdir -p ~/.hammerspoon/Spoons
 
-git clone https://github.com/monkeyjunglejuice/ShiftyEscape.spoon.git ~/.hammerspoon/Spoons/ShiftyEscape.spoon
-
-cd ~/.hammerspoon/Spoons/ShiftyEscape.spoon
-
-./script/setup
+git clone https://github.com/monkeyjunglejuice/ShiftyEscape.spoon.git ~/.hammerspoon/Spoons/ShiftyEscape.spoon --depth 1
 ```
-
-#### Optional: You're just a few seconds away from a [more useful caps lock key](#optional-a-more-useful-caps-lock-key)
-
-With one more bit of setup, you'll be able to hold <kbd>caps lock</kbd> for <kbd>control</kbd>:
-
-Open *System Preferences*, navigate to *Keyboard > Modifier Keys*, and set the <kbd>caps lock</kbd> key to <kbd>control</kbd>. [[screenshot]](https://user-images.githubusercontent.com/2988/27111039-7f620442-507b-11e7-9bcf-93d46e14af13.png)
 
 ## Credits
 
-All credit goes to [@jasonrudolph](https://github.com/jasonrudolph) who wrote all the code of this Hammerspoon config. I just changed the key initially used as <kbd>escape</kbd> from <kbd>control</kbd> to <kbd>shift</kbd>, because it's even better to reach than <kbd>control</kbd> mapped to <kbd>caps lock</kbd> on most keyboards.
+All credit goes to [@jasonrudolph](https://github.com/jasonrudolph) who wrote the initial version of this Hammerspoon plugin. I just changed the key used as <kbd>escape</kbd> from <kbd>control</kbd> to <kbd>shift</kbd>, because it's even better to reach than <kbd>control</kbd> mapped to <kbd>caps lock</kbd> on most keyboards.
 
-Shout-out to [@arbelt](https://github.com/arbelt) and [@jasoncodes](https://github.com/jasoncodes) for the original implementation of this functionality. ⚡️🍻🌟
+Shout-out to [@arbelt](https://github.com/arbelt) and [@jasoncodes](https://github.com/jasoncodes) for the original implementation of this functionality.
 
 This code is an adaptation of their work:
 - <https://gist.github.com/arbelt/b91e1f38a0880afb316dd5b5732759f1>
-- <https://github.com/jasoncodes/dotfiles/blob/ac9f3ac/hammerspoon/shift_escape.lua>
-
-## You might also like
-
-Still reading? Dude, you're pretty serious about your keyboard. Lucky for you, there's more where this came from. Check out [jasonrudolph/keyboard](https://github.com/jasonrudolph/keyboard) for even more fun. ⌨🤓
-
-[hammerspoon]: http://www.hammerspoon.org
+- <https://github.com/jasoncodes/dotfiles/blob/ac9f3ac/hammerspoon/control_escape.lua>
