@@ -19,7 +19,7 @@ With that in mind, we can teach the <kbd>shift</kbd> key to pull double duty:
 ```sh
 mkdir -p ~/.hammerspoon/Spoons
 
-git clone https://github.com/monkeyjunglejuice/ShiftyEscape.spoon.git ~/.hammerspoon/Spoons/ShiftyEscape.spoon --depth 1
+git clone --depth 1 https://github.com/monkeyjunglejuice/ShiftyEscape.spoon.git ~/.hammerspoon/Spoons/ShiftyEscape.spoon
 ```
 
 3. Put this in your `~/.hammerspoon/init.el`:
